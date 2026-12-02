@@ -607,7 +607,8 @@
     "map": "Karte",
     "photographers": "Unsere Fotografen",
     "services": "Notdienste",
-    "statistics": "Statistiken"
+    "statistics": "Statistiken",
+    "partners": "Partner"
   },
   "post": {
     "breadcrumb_map": "Karte",
@@ -1041,5 +1042,20 @@
     "services_chart_photos": "Jeder Balken ist ein Rettungsdienst im ganzen Land; der blaue Teil der Fahrzeuge und Standorte hat schon ein Foto. Fahrzeuge sind Autos, Boote und Luftfahrzeuge; Standorte sind die Gebäude auf der Karte, etwa Wachen, Dienststellen, Stützpunkte und Krankenhäuser.",
     "tile_total": "In unserer Datenbank",
     "tile_total_note": "{vehicles} Fahrzeuge und {posts} Standorte"
+  },
+  "partners": {
+    "page_title": "Partner - HulpdienstvoertuigenBenelux",
+    "meta_description": "Organisationen, die uns erlauben, Fotos ihrer Fahrzeuge zu verwenden, wie Sanquin, Ziegler, die KNRM und die niederländische Küstenwache.",
+    "og_title": "Unsere Partner - HulpdienstvoertuigenBenelux",
+    "og_description": "Organisationen, die uns erlauben, Fotos ihrer Fahrzeuge zu verwenden.",
+    "hero_title": "Unsere Partner",
+    "hero_subtitle": "Organisationen, die uns die Nutzung von Fotos erlauben",
+    "intro": "Diese Organisationen erlauben uns, Fotos ihrer Fahrzeuge auf der Website zu verwenden. Dafür sind wir ihnen dankbar. Klicken Sie auf einen Partner, um seine Website zu besuchen.",
+    "sanquin_text": "Sanquin sorgt für die Blutversorgung in den Niederlanden und bringt Blut und Blutprodukte zu den Krankenhäusern, wenn nötig mit Eile.",
+    "ziegler_text": "Ziegler baut Feuerwehrfahrzeuge und Feuerwehrausrüstung. Viele Feuerwehren im Benelux fahren mit Fahrzeugen von Ziegler.",
+    "knrm_text": "Die Königlich Niederländische Rettungsgesellschaft (KNRM) rettet mit ehrenamtlichen Besatzungen Menschen in Not auf der Nordsee, dem Wattenmeer und großen Binnengewässern.",
+    "kustwacht_name": "Küstenwache",
+    "kustwacht_text": "Die niederländische Küstenwache koordiniert Suche und Rettung auf See und überwacht die Nordsee.",
+    "note": "Sind Sie eine Organisation und möchten Sie ebenfalls Partner werden? Nehmen Sie über die <a href=\"/contact\" class=\"pt-link\">Kontaktseite</a> Kontakt mit uns auf."
   }
 }

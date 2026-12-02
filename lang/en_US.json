@@ -428,7 +428,8 @@
     "all_photos": "All photos",
     "photographers": "Our photographers",
     "services": "Emergency services",
-    "statistics": "Statistics"
+    "statistics": "Statistics",
+    "partners": "Partners"
   },
   "footer": {
     "description": "The most complete overview of emergency vehicles in the Benelux. Discover, compare and learn about the different vehicles that are deployed for our safety.",
@@ -1038,5 +1039,20 @@
     "services_chart_photos": "Each bar is one emergency service for the whole country; the blue part of the vehicles and locations already has a photo. Vehicles are cars, boats and aircraft; locations are the buildings on the map, such as stations, police offices, standby points and hospitals.",
     "tile_total": "In our database",
     "tile_total_note": "{vehicles} vehicles and {posts} locations"
+  },
+  "partners": {
+    "page_title": "Partners - HulpdienstvoertuigenBenelux",
+    "meta_description": "Organisations that give us permission to use photos of their vehicles, such as Sanquin, Ziegler, the KNRM and the Netherlands Coastguard.",
+    "og_title": "Our partners - HulpdienstvoertuigenBenelux",
+    "og_description": "Organisations that give us permission to use photos of their vehicles.",
+    "hero_title": "Our partners",
+    "hero_subtitle": "Organisations that give us permission to use photos",
+    "intro": "These organisations give us permission to use photos of their vehicles on the website, and we are grateful for that. Click a partner to visit their website.",
+    "sanquin_text": "Sanquin runs the blood supply in the Netherlands and delivers blood and blood products to hospitals, urgently when needed.",
+    "ziegler_text": "Ziegler builds fire engines and firefighting equipment. Many fire services in the Benelux use Ziegler vehicles.",
+    "knrm_text": "The Royal Netherlands Sea Rescue Institution (KNRM) uses volunteer crews to rescue people in distress on the North Sea, the Wadden Sea and large inland waters.",
+    "kustwacht_name": "Coastguard",
+    "kustwacht_text": "The Netherlands Coastguard coordinates search and rescue at sea and monitors the North Sea.",
+    "note": "Are you an organisation that would like to become a partner? Please get in touch via the <a href=\"/contact\" class=\"pt-link\">contact page</a>."
   }
 }
