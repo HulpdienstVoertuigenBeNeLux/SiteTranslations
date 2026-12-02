@@ -607,7 +607,8 @@
     "map": "Carte",
     "photographers": "Nos photographes",
     "services": "Services d'urgence",
-    "statistics": "Statistiques"
+    "statistics": "Statistiques",
+    "partners": "Partenaires"
   },
   "post": {
     "breadcrumb_map": "Carte",
@@ -1041,5 +1042,20 @@
     "services_chart_photos": "Chaque barre représente un service de secours pour tout le pays ; la partie bleue des véhicules et des sites a déjà une photo. Les véhicules sont les voitures, bateaux et aéronefs ; les sites sont les bâtiments sur la carte, comme les casernes, bureaux, postes et hôpitaux.",
     "tile_total": "Dans notre base de données",
     "tile_total_note": "{vehicles} véhicules et {posts} sites"
+  },
+  "partners": {
+    "page_title": "Partenaires - HulpdienstvoertuigenBenelux",
+    "meta_description": "Organisations qui nous autorisent à utiliser des photos de leurs véhicules, comme Sanquin, Ziegler, la KNRM et la Garde côtière néerlandaise.",
+    "og_title": "Nos partenaires - HulpdienstvoertuigenBenelux",
+    "og_description": "Organisations qui nous autorisent à utiliser des photos de leurs véhicules.",
+    "hero_title": "Nos partenaires",
+    "hero_subtitle": "Organisations qui nous autorisent à utiliser des photos",
+    "intro": "Ces organisations nous autorisent à utiliser des photos de leurs véhicules sur le site, et nous les en remercions. Cliquez sur un partenaire pour visiter son site web.",
+    "sanquin_text": "Sanquin assure l'approvisionnement en sang aux Pays-Bas et livre le sang et les produits sanguins aux hôpitaux, en urgence si nécessaire.",
+    "ziegler_text": "Ziegler construit des véhicules et du matériel de lutte contre l'incendie. De nombreux services d'incendie du Benelux roulent avec des véhicules Ziegler.",
+    "knrm_text": "La Société royale néerlandaise de sauvetage en mer (KNRM) secourt, avec des équipages bénévoles, les personnes en détresse en mer du Nord, dans la mer des Wadden et sur les grandes voies d'eau intérieures.",
+    "kustwacht_name": "Garde côtière",
+    "kustwacht_text": "La Garde côtière néerlandaise coordonne la recherche et le sauvetage en mer et surveille la mer du Nord.",
+    "note": "Vous êtes une organisation et souhaitez devenir partenaire ? Contactez-nous via la <a href=\"/contact\" class=\"pt-link\">page de contact</a>."
   }
 }

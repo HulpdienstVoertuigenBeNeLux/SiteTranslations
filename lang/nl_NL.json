@@ -428,7 +428,8 @@
     "photographers": "Onze fotografen",
     "all_photos": "Alle foto's",
     "services": "Hulpdiensten",
-    "statistics": "Statistieken"
+    "statistics": "Statistieken",
+    "partners": "Partners"
   },
   "footer": {
     "description": "Het meest complete overzicht van hulpdienstvoertuigen in de Benelux. Ontdek, vergelijk en leer over de verschillende voertuigen die worden ingezet voor onze veiligheid.",
@@ -1038,5 +1039,20 @@
     "services_chart_photos": "Elke balk is één hulpdienst in het hele land; het blauwe deel van de voertuigen en locaties heeft al een foto. Voertuigen zijn auto's, boten en luchtvaartuigen; locaties zijn de gebouwen op de kaart, zoals kazernes, bureaus, standplaatsen en ziekenhuizen.",
     "tile_total": "In onze database",
     "tile_total_note": "{vehicles} voertuigen en {posts} locaties"
+  },
+  "partners": {
+    "page_title": "Partners - HulpdienstvoertuigenBenelux",
+    "meta_description": "Organisaties die ons toestemming geven om foto's van hun voertuigen te gebruiken, zoals Sanquin, Ziegler, de KNRM en de Kustwacht.",
+    "og_title": "Onze partners - HulpdienstvoertuigenBenelux",
+    "og_description": "Organisaties die ons toestemming geven om foto's van hun voertuigen te gebruiken.",
+    "hero_title": "Onze partners",
+    "hero_subtitle": "Organisaties die ons toestemming geven voor het gebruik van foto's",
+    "intro": "Deze organisaties geven ons toestemming om foto's van hun voertuigen op de website te gebruiken. Daar zijn we ze dankbaar voor. Klik op een partner om naar hun website te gaan.",
+    "sanquin_text": "Sanquin zorgt voor de bloedvoorziening in Nederland en brengt bloed en bloedproducten naar de ziekenhuizen, waar nodig met spoed.",
+    "ziegler_text": "Ziegler bouwt brandweervoertuigen en brandweermaterieel. Veel brandweerkorpsen in de Benelux rijden met voertuigen van Ziegler.",
+    "knrm_text": "De Koninklijke Nederlandse Redding Maatschappij redt met vrijwilligers mensen in nood op de Noordzee, de Waddenzee en de grote binnenwateren.",
+    "kustwacht_name": "Kustwacht",
+    "kustwacht_text": "De Kustwacht coördineert opsporing en redding op zee en houdt toezicht op de Noordzee.",
+    "note": "Bent u een organisatie en wilt u ook partner worden? Neem dan contact met ons op via de <a href=\"/contact\" class=\"pt-link\">contactpagina</a>."
   }
 }
