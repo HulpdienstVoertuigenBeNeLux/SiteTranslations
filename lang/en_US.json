@@ -1054,5 +1054,12 @@
     "kustwacht_name": "Coastguard",
     "kustwacht_text": "The Netherlands Coastguard coordinates search and rescue at sea and monitors the North Sea.",
     "note": "Are you an organisation that would like to become a partner? Please get in touch via the <a href=\"/contact\" class=\"pt-link\">contact page</a>."
+  },
+  "feestdagen": {
+    "kerst": "Team HulpdienstvoertuigenBeNeLux wishes you a merry Christmas and a happy New Year!",
+    "nieuwjaar": "Team HulpdienstvoertuigenBeNeLux wishes you a happy and safe New Year!",
+    "sinterklaas": "Team HulpdienstvoertuigenBeNeLux wishes you a happy Sinterklaas!",
+    "koningsdag": "Team HulpdienstvoertuigenBeNeLux wishes everyone a happy King's Day!",
+    "pasen": "Team HulpdienstvoertuigenBeNeLux wishes you a happy Easter!"
   }
 }

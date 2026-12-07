@@ -1057,5 +1057,12 @@
     "kustwacht_name": "Küstenwache",
     "kustwacht_text": "Die niederländische Küstenwache koordiniert Suche und Rettung auf See und überwacht die Nordsee.",
     "note": "Sind Sie eine Organisation und möchten Sie ebenfalls Partner werden? Nehmen Sie über die <a href=\"/contact\" class=\"pt-link\">Kontaktseite</a> Kontakt mit uns auf."
+  },
+  "feestdagen": {
+    "kerst": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen frohe Weihnachten und ein gutes neues Jahr!",
+    "nieuwjaar": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen ein frohes und sicheres neues Jahr!",
+    "sinterklaas": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen einen schönen Nikolaustag!",
+    "koningsdag": "Das Team HulpdienstvoertuigenBeNeLux wünscht allen einen schönen Königstag!",
+    "pasen": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen frohe Ostern!"
   }
 }

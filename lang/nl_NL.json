@@ -1054,5 +1054,12 @@
     "kustwacht_name": "Kustwacht",
     "kustwacht_text": "De Kustwacht coördineert opsporing en redding op zee en houdt toezicht op de Noordzee.",
     "note": "Bent u een organisatie en wilt u ook partner worden? Neem dan contact met ons op via de <a href=\"/contact\" class=\"pt-link\">contactpagina</a>."
+  },
+  "feestdagen": {
+    "kerst": "Team HulpdienstvoertuigenBeNeLux wenst u een fijne kerst en een gelukkig nieuwjaar!",
+    "nieuwjaar": "Team HulpdienstvoertuigenBeNeLux wenst u een gelukkig en veilig nieuwjaar!",
+    "sinterklaas": "Team HulpdienstvoertuigenBeNeLux wenst u een fijne Sinterklaas!",
+    "koningsdag": "Team HulpdienstvoertuigenBeNeLux wenst iedereen een fijne Koningsdag!",
+    "pasen": "Team HulpdienstvoertuigenBeNeLux wenst u fijne paasdagen!"
   }
 }

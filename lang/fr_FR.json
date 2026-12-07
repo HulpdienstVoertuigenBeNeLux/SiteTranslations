@@ -1057,5 +1057,12 @@
     "kustwacht_name": "Garde côtière",
     "kustwacht_text": "La Garde côtière néerlandaise coordonne la recherche et le sauvetage en mer et surveille la mer du Nord.",
     "note": "Vous êtes une organisation et souhaitez devenir partenaire ? Contactez-nous via la <a href=\"/contact\" class=\"pt-link\">page de contact</a>."
+  },
+  "feestdagen": {
+    "kerst": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite un joyeux Noël et une bonne année !",
+    "nieuwjaar": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite une bonne et heureuse année !",
+    "sinterklaas": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite une joyeuse Saint-Nicolas !",
+    "koningsdag": "L'équipe Team HulpdienstvoertuigenBeNeLux souhaite à tous une joyeuse fête du Roi !",
+    "pasen": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite de joyeuses Pâques !"
   }
 }
