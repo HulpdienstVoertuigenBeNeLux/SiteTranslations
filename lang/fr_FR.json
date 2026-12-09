@@ -868,7 +868,8 @@
     "og_description": "Informations détaillées sur les stations de service d'urgence et les véhicules dans le Benelux.",
     "twitter_description": "Informations détaillées sur les stations de service d'urgence et les véhicules dans le Benelux.",
     "no_photo_yet": "Pas encore de photo disponible. Avez-vous photographié ce véhicule ou ce post ?",
-    "submit_photo": "Soumettre la photo"
+    "submit_photo": "Soumettre la photo",
+    "no_photo_vws": "Nous n'acceptons pas de photos des emplacements de stationnement VWS."
   },
   "fotografen": {
     "empty": "Aucun photographe trouvé.",

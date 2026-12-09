@@ -556,7 +556,8 @@
     "breadcrumb_home": "Home",
     "loading": "Laden...",
     "no_photo_yet": "Nog geen foto beschikbaar. Heb jij dit voertuig of deze post gefotografeerd?",
-    "submit_photo": "Foto inzenden"
+    "submit_photo": "Foto inzenden",
+    "no_photo_vws": "Voor VWS-standplaatsen nemen we geen foto's aan."
   },
   "error404": {
     "page_title": "404 - Pagina niet gevonden - HulpdienstvoertuigenBenelux",
