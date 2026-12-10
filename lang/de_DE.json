@@ -868,7 +868,8 @@
     "twitter_description": "Detaillierte Informationen zu Notdienststationen und Fahrzeugen im Benelux.",
     "meta_description": "Detaillierte Informationen zu Notdienststationen und Fahrzeugen. Rufnummer, Kennzeichen, Art und Standort von Polizei, Feuerwehr, Krankenwagen und anderen hulpdienstvoertuigen im Benelux.",
     "no_photo_yet": "Noch kein Foto verfügbar. Hast du dieses Fahrzeug oder diesen Post fotografiert?",
-    "submit_photo": "Foto einreichen"
+    "submit_photo": "Foto einreichen",
+    "no_photo_vws": "Für VWS-Bereitstellungsplätze nehmen wir keine Fotos an."
   },
   "fotografen": {
     "empty": "Fotografen noch nicht gefunden.",
