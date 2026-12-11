@@ -902,7 +902,8 @@
     "twitter_description": "Detaillierte Informationen zu Notdienststationen und Fahrzeugen im Benelux.",
     "meta_description": "Detaillierte Informationen zu Notdienststationen und Fahrzeugen. Rufnummer, Kennzeichen, Art und Standort von Polizei, Feuerwehr, Krankenwagen und anderen hulpdienstvoertuigen im Benelux.",
     "no_photo_yet": "Noch kein Foto verfügbar. Hast du dieses Fahrzeug oder diesen Post fotografiert?",
-    "submit_photo": "Foto einreichen"
+    "submit_photo": "Foto einreichen",
+    "no_photo_vws": "Für VWS-Bereitstellungsplätze nehmen wir keine Fotos an."
   },
   "fotografen": {
     "empty": "Fotografen noch nicht gefunden.",
@@ -1095,5 +1096,17 @@
     "kustwacht_name": "Küstenwache",
     "kustwacht_text": "Die niederländische Küstenwache koordiniert Suche und Rettung auf See und überwacht die Nordsee.",
     "note": "Sind Sie eine Organisation und möchten Sie ebenfalls Partner werden? Nehmen Sie über die <a href=\"/contact\" class=\"pt-link\">Kontaktseite</a> Kontakt mit uns auf."
+  },
+  "feestdagen": {
+    "kerst": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen frohe Weihnachten und ein gutes neues Jahr!",
+    "nieuwjaar": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen ein frohes und sicheres neues Jahr!",
+    "sinterklaas": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen einen schönen Nikolaustag!",
+    "koningsdag": "Das Team HulpdienstvoertuigenBeNeLux wünscht allen einen schönen Königstag!",
+    "pasen": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen frohe Ostern!",
+    "koningsfeest": "Das Team HulpdienstvoertuigenBeNeLux wünscht allen ein schönes Königsfest!",
+    "nationaalbe": "Das Team HulpdienstvoertuigenBeNeLux wünscht allen einen schönen belgischen Nationalfeiertag!",
+    "nationaallux": "Das Team HulpdienstvoertuigenBeNeLux wünscht allen einen schönen Nationalfeierdag!",
+    "eenheidde": "Das Team HulpdienstvoertuigenBeNeLux wünscht allen einen schönen Tag der Deutschen Einheit!",
+    "sintniklaas": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen einen schönen Nikolaustag!"
   }
 }

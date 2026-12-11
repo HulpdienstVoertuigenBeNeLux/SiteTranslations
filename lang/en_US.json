@@ -589,7 +589,8 @@
     "breadcrumb_home": "Home",
     "loading": "Loading...",
     "no_photo_yet": "No photo available yet. Did you photograph this vehicle or building?",
-    "submit_photo": "Submit photo"
+    "submit_photo": "Submit photo",
+    "no_photo_vws": "We do not accept photos of VWS standby locations."
   },
   "error404": {
     "page_title": "404 - Page not found - HulpdienstvoertuigenBenelux",
@@ -1092,5 +1093,17 @@
     "kustwacht_name": "Coastguard",
     "kustwacht_text": "The Netherlands Coastguard coordinates search and rescue at sea and monitors the North Sea.",
     "note": "Are you an organisation that would like to become a partner? Please get in touch via the <a href=\"/contact\" class=\"pt-link\">contact page</a>."
+  },
+  "feestdagen": {
+    "kerst": "Team HulpdienstvoertuigenBeNeLux wishes you a merry Christmas and a happy New Year!",
+    "nieuwjaar": "Team HulpdienstvoertuigenBeNeLux wishes you a happy and safe New Year!",
+    "sinterklaas": "Team HulpdienstvoertuigenBeNeLux wishes you a happy Sinterklaas!",
+    "koningsdag": "Team HulpdienstvoertuigenBeNeLux wishes everyone a happy King's Day!",
+    "pasen": "Team HulpdienstvoertuigenBeNeLux wishes you a happy Easter!",
+    "koningsfeest": "Team HulpdienstvoertuigenBeNeLux wishes everyone a happy King's Feast!",
+    "nationaalbe": "Team HulpdienstvoertuigenBeNeLux wishes everyone a happy Belgian National Day!",
+    "nationaallux": "Team HulpdienstvoertuigenBeNeLux wishes everyone a happy Nationalfeierdag!",
+    "eenheidde": "Team HulpdienstvoertuigenBeNeLux wishes everyone a happy German Unity Day!",
+    "sintniklaas": "Team HulpdienstvoertuigenBeNeLux wishes you a happy Saint Nicholas!"
   }
 }

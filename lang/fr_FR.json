@@ -902,7 +902,8 @@
     "og_description": "Informations détaillées sur les stations de service d'urgence et les véhicules dans le Benelux.",
     "twitter_description": "Informations détaillées sur les stations de service d'urgence et les véhicules dans le Benelux.",
     "no_photo_yet": "Pas encore de photo disponible. Avez-vous photographié ce véhicule ou ce post ?",
-    "submit_photo": "Soumettre la photo"
+    "submit_photo": "Soumettre la photo",
+    "no_photo_vws": "Nous n'acceptons pas de photos des emplacements de stationnement VWS."
   },
   "fotografen": {
     "empty": "Aucun photographe trouvé.",
@@ -1095,5 +1096,17 @@
     "kustwacht_name": "Garde côtière",
     "kustwacht_text": "La Garde côtière néerlandaise coordonne la recherche et le sauvetage en mer et surveille la mer du Nord.",
     "note": "Vous êtes une organisation et souhaitez devenir partenaire ? Contactez-nous via la <a href=\"/contact\" class=\"pt-link\">page de contact</a>."
+  },
+  "feestdagen": {
+    "kerst": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite un joyeux Noël et une bonne année !",
+    "nieuwjaar": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite une bonne et heureuse année !",
+    "sinterklaas": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite une joyeuse Saint-Nicolas !",
+    "koningsdag": "L'équipe Team HulpdienstvoertuigenBeNeLux souhaite à tous une joyeuse fête du Roi !",
+    "pasen": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite de joyeuses Pâques !",
+    "koningsfeest": "L'équipe Team HulpdienstvoertuigenBeNeLux souhaite à tous une joyeuse fête du Roi !",
+    "nationaalbe": "L'équipe Team HulpdienstvoertuigenBeNeLux souhaite à tous une bonne Fête nationale belge !",
+    "nationaallux": "L'équipe Team HulpdienstvoertuigenBeNeLux souhaite à tous une bonne Fête nationale luxembourgeoise !",
+    "eenheidde": "L'équipe Team HulpdienstvoertuigenBeNeLux souhaite à tous une bonne Journée de l'unité allemande !",
+    "sintniklaas": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite une joyeuse Saint-Nicolas !"
   }
 }
