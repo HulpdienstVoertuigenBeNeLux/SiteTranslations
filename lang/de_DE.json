@@ -1170,18 +1170,20 @@
   },
   "partners": {
     "page_title": "Partner - HulpdienstvoertuigenBenelux",
-    "meta_description": "Organisationen, die uns erlauben, Fotos ihrer Fahrzeuge zu verwenden, wie Sanquin, Ziegler, die KNRM und die niederländische Küstenwache.",
-    "og_title": "Unsere Partner - HulpdienstvoertuigenBenelux",
-    "og_description": "Organisationen, die uns erlauben, Fotos ihrer Fahrzeuge zu verwenden.",
-    "hero_title": "Unsere Partner",
-    "hero_subtitle": "Organisationen, die uns die Nutzung von Fotos erlauben",
-    "intro": "Diese Organisationen erlauben uns, Fotos ihrer Standorte und ihrer Ausrüstung auf der Website zu verwenden. Dafür sind wir ihnen dankbar. Klicken Sie auf einen Partner, um seine Website zu besuchen.",
+    "meta_description": "Unsere Partner und die Organisationen, deren Bildmaterial wir verwenden dürfen, zum Beispiel Sanquin, Ziegler, die KNRM und die niederländische Küstenwache.",
+    "og_title": "Partner und Bildmaterial - HulpdienstvoertuigenBenelux",
+    "og_description": "Unsere Partner und die Organisationen, deren Bildmaterial wir verwenden dürfen.",
+    "hero_title": "Partner",
+    "hero_subtitle": "Kooperationen und Organisationen, deren Bildmaterial wir verwenden dürfen",
+    "partners_title": "Unsere Partner",
+    "media_title": "Vielen Dank an",
+    "intro": "Diese Organisationen erlauben uns, Fotos ihrer Standorte und ihrer Ausrüstung auf der Website zu verwenden. Dafür sind wir ihnen dankbar. Klicken Sie auf eine Organisation, um ihre Website zu besuchen.",
     "sanquin_text": "Sanquin sorgt für die Blutversorgung in den Niederlanden und bringt Blut und Blutprodukte zu den Krankenhäusern, wenn nötig mit Eile.",
     "ziegler_text": "Ziegler baut Feuerwehrfahrzeuge und Feuerwehrausrüstung. Viele Feuerwehren im Benelux fahren mit Fahrzeugen von Ziegler.",
     "knrm_text": "Die Königlich Niederländische Rettungsgesellschaft (KNRM) rettet mit ehrenamtlichen Besatzungen Menschen in Not auf der Nordsee, dem Wattenmeer und großen Binnengewässern.",
     "kustwacht_name": "Kustwacht",
     "kustwacht_text": "Die Kustwacht (niederländische Küstenwache) koordiniert Suche und Rettung auf See und überwacht die Nordsee.",
-    "note": "Sind Sie eine Organisation und möchten Sie ebenfalls Partner werden? Nehmen Sie über die <a href=\"/contact\" class=\"pt-link\">Kontaktseite</a> Kontakt mit uns auf."
+    "note": "Möchten Sie mit uns zusammenarbeiten, oder dürfen wir auch Ihr Bildmaterial verwenden? Dann nehmen Sie bitte über die <a href=\"/contact\" class=\"pt-link\">Kontaktseite</a> Kontakt mit uns auf."
   },
   "feestdagen": {
     "kerst": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen frohe Weihnachten und ein gutes neues Jahr!",
