@@ -1167,18 +1167,20 @@
   },
   "partners": {
     "page_title": "Partners - HulpdienstvoertuigenBenelux",
-    "meta_description": "Organisaties die ons toestemming geven om foto's van hun voertuigen te gebruiken, zoals Sanquin, Ziegler, de KNRM en de Kustwacht.",
-    "og_title": "Onze partners - HulpdienstvoertuigenBenelux",
-    "og_description": "Organisaties die ons toestemming geven om foto's van hun voertuigen te gebruiken.",
-    "hero_title": "Onze partners",
-    "hero_subtitle": "Organisaties die ons toestemming geven voor het gebruik van foto's",
-    "intro": "Deze organisaties geven ons toestemming om foto's van hun vestigingen en materiaal op de website te gebruiken. Daar zijn we ze dankbaar voor. Klik op een partner om naar hun website te gaan.",
+    "meta_description": "Onze partners en de organisaties van wie wij beeldmateriaal mogen gebruiken, zoals Sanquin, Ziegler, de KNRM en de Kustwacht.",
+    "og_title": "Partners en beeldmateriaal - HulpdienstvoertuigenBenelux",
+    "og_description": "Onze partners en de organisaties van wie wij beeldmateriaal mogen gebruiken.",
+    "hero_title": "Partners",
+    "hero_subtitle": "Samenwerkingen en organisaties van wie we beeldmateriaal mogen gebruiken",
+    "partners_title": "Onze partners",
+    "media_title": "Met dank aan",
+    "intro": "Van deze organisaties mogen wij foto's van hun vestigingen en materiaal op de website gebruiken. Daar zijn we ze dankbaar voor. Klik op een organisatie om naar hun website te gaan.",
     "sanquin_text": "Sanquin zorgt voor de bloedvoorziening in Nederland en brengt bloed en bloedproducten naar de ziekenhuizen, waar nodig met spoed.",
     "ziegler_text": "Ziegler bouwt brandweervoertuigen en brandweermaterieel. Veel brandweerkorpsen in de Benelux rijden met voertuigen van Ziegler.",
     "knrm_text": "De Koninklijke Nederlandse Redding Maatschappij redt met vrijwilligers mensen in nood op de Noordzee, de Waddenzee en de grote binnenwateren.",
     "kustwacht_name": "Kustwacht",
     "kustwacht_text": "De Kustwacht coördineert opsporing en redding op zee en houdt toezicht op de Noordzee.",
-    "note": "Bent u een organisatie en wilt u ook partner worden? Neem dan contact met ons op via de <a href=\"/contact\" class=\"pt-link\">contactpagina</a>."
+    "note": "Wilt u met ons samenwerken, of mogen wij ook uw beeldmateriaal gebruiken? Neem dan contact met ons op via de <a href=\"/contact\" class=\"pt-link\">contactpagina</a>."
   },
   "feestdagen": {
     "kerst": "Team HulpdienstvoertuigenBeNeLux wenst u een fijne kerst en een gelukkig nieuwjaar!",
