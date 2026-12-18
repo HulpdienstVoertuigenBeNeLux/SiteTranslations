@@ -429,6 +429,7 @@
     "has_photo_address": "This building already has a photo. Choose another building.",
     "file_invalid_type": "Only JPG, PNG and WEBP files are allowed",
     "file_too_large": "is larger than 25MB",
+    "file_read_error": "this photo could not be read. Please select it again.",
     "file_selected": "1 file selected",
     "max_one_photo": "You can add a maximum of 1 photo per vehicle",
     "has_pending": "Pending approval",
