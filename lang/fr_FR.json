@@ -427,6 +427,7 @@
     "has_photo_address": "Cette adresse a deja une photo. Choisissez une autre adresse.",
     "file_invalid_type": "Seuls les fichiers JPG, PNG et WEBP sont autorises",
     "file_too_large": "depasse 25MB",
+    "file_read_error": "cette photo n'a pas pu etre lue. Selectionnez-la a nouveau.",
     "file_selected": "1 fichier selectionne",
     "max_one_photo": "Vous pouvez ajouter au maximum 1 photo par vehicule",
     "discord_logout": "Se déconnecter",

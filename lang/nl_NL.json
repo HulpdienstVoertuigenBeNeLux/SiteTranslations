@@ -429,6 +429,7 @@
     "has_photo_address": "Deze post heeft al een foto. Kies een andere post.",
     "file_invalid_type": "Alleen JPG, PNG en WEBP bestanden zijn toegestaan",
     "file_too_large": "is groter dan 25MB",
+    "file_read_error": "deze foto kon niet gelezen worden. Kies hem opnieuw.",
     "file_selected": "1 bestand geselecteerd",
     "max_one_photo": "Je kunt maximaal 1 foto per voertuig toevoegen",
     "has_pending": "In afwachting van goedkeuring",
