@@ -679,7 +679,9 @@
     "twitter_title": "Message - HulpdienstvoertuigenBenelux",
     "vehicles_title": "Véhicules",
     "info_title": "Informations",
-    "vehicle_no_photo": "Pas encore de photo"
+    "vehicle_no_photo": "Pas encore de photo",
+    "vws_hero_title": "Points de stationnement",
+    "vws_hero_subtitle": "Points de stationnement des ambulances dans cette région"
   },
   "privacy": {
     "back_to_top": "Retour en haut",
@@ -1220,5 +1222,10 @@
     "nationaallux": "L'équipe Team HulpdienstvoertuigenBeNeLux souhaite à tous une bonne Fête nationale luxembourgeoise !",
     "eenheidde": "L'équipe Team HulpdienstvoertuigenBeNeLux souhaite à tous une bonne Journée de l'unité allemande !",
     "sintniklaas": "L'équipe Team HulpdienstvoertuigenBeNeLux vous souhaite une joyeuse Saint-Nicolas !"
+  },
+  "gebouw": {
+    "hero_title": "Bâtiment",
+    "vws_hero_subtitle": "Point de stationnement des ambulances",
+    "details_title": "Informations sur le bâtiment"
   }
 }

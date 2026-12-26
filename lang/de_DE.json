@@ -679,7 +679,9 @@
     "twitter_title": "Beitrag – HulpdienstvoertuigenBenelux",
     "vehicles_title": "Fahrzeuge",
     "info_title": "Information",
-    "vehicle_no_photo": "Noch kein Foto"
+    "vehicle_no_photo": "Noch kein Foto",
+    "vws_hero_title": "Bereitstellungsplätze",
+    "vws_hero_subtitle": "Bereitstellungsplätze des Rettungsdienstes in dieser Region"
   },
   "privacy": {
     "back_to_top": "Zurück nach oben",
@@ -1220,5 +1222,10 @@
     "nationaallux": "Das Team HulpdienstvoertuigenBeNeLux wünscht allen einen schönen Nationalfeierdag!",
     "eenheidde": "Das Team HulpdienstvoertuigenBeNeLux wünscht allen einen schönen Tag der Deutschen Einheit!",
     "sintniklaas": "Das Team HulpdienstvoertuigenBeNeLux wünscht Ihnen einen schönen Nikolaustag!"
+  },
+  "gebouw": {
+    "hero_title": "Gebäude",
+    "vws_hero_subtitle": "Bereitstellungsplatz des Rettungsdienstes",
+    "details_title": "Gebäudeinformationen"
   }
 }
