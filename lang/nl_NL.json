@@ -383,7 +383,9 @@
     "location_photo": "Locatie foto",
     "search_service": "Zoek dienst...",
     "search_region": "Zoek regio...",
-    "search_none": "Geen resultaten"
+    "search_none": "Geen resultaten",
+    "label_donaties": "Donaties",
+    "label_capaciteit": "Capaciteit"
   },
   "upload": {
     "submitting": "Bezig met verzenden...",
@@ -576,7 +578,8 @@
     "info_title": "Informatie",
     "vehicle_no_photo": "Nog geen foto",
     "vws_hero_title": "VWS-standplaatsen",
-    "vws_hero_subtitle": "Standplaatsen van de ambulancedienst in deze regio"
+    "vws_hero_subtitle": "Standplaatsen van de ambulancedienst in deze regio",
+    "locations_title": "Locaties"
   },
   "voertuigen": {
     "page_title": "Voertuig - HulpdienstvoertuigenBenelux",
@@ -607,7 +610,8 @@
     "loading": "Laden...",
     "no_photo_yet": "Nog geen foto beschikbaar. Heb jij dit voertuig of deze post gefotografeerd?",
     "submit_photo": "Foto inzenden",
-    "no_photo_vws": "Voor VWS-standplaatsen nemen we geen foto's aan."
+    "no_photo_vws": "Voor VWS-standplaatsen nemen we geen foto's aan.",
+    "no_photo_kustwacht": "Van kustwachtlocaties nemen we geen foto's van het gebouw aan, alleen van de voertuigen."
   },
   "error404": {
     "page_title": "404 - Pagina niet gevonden - HulpdienstvoertuigenBenelux",
