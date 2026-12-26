@@ -574,7 +574,9 @@
     "map_full": "View full map",
     "invalid_url": "Invalid link",
     "info_title": "Information",
-    "vehicle_no_photo": "No photo yet"
+    "vehicle_no_photo": "No photo yet",
+    "vws_hero_title": "Standby locations",
+    "vws_hero_subtitle": "Ambulance standby locations in this region"
   },
   "voertuigen": {
     "page_title": "Vehicle - HulpdienstvoertuigenBenelux",
@@ -1217,5 +1219,10 @@
     "nationaallux": "Team HulpdienstvoertuigenBeNeLux wishes everyone a happy Nationalfeierdag!",
     "eenheidde": "Team HulpdienstvoertuigenBeNeLux wishes everyone a happy German Unity Day!",
     "sintniklaas": "Team HulpdienstvoertuigenBeNeLux wishes you a happy Saint Nicholas!"
+  },
+  "gebouw": {
+    "hero_title": "Building",
+    "vws_hero_subtitle": "Ambulance standby location",
+    "details_title": "Building information"
   }
 }
