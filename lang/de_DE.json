@@ -383,7 +383,9 @@
     "location_photo": "Standortfoto",
     "search_service": "Dienst suchen...",
     "search_region": "Region suchen...",
-    "search_none": "Keine Ergebnisse"
+    "search_none": "Keine Ergebnisse",
+    "label_donaties": "Spenden",
+    "label_capaciteit": "Kapazität"
   },
   "upload": {
     "page_title": "Fotos hochladen - HulpdienstvoertuigenBenelux",
@@ -681,7 +683,8 @@
     "info_title": "Information",
     "vehicle_no_photo": "Noch kein Foto",
     "vws_hero_title": "Bereitstellungsplätze",
-    "vws_hero_subtitle": "Bereitstellungsplätze des Rettungsdienstes in dieser Region"
+    "vws_hero_subtitle": "Bereitstellungsplätze des Rettungsdienstes in dieser Region",
+    "locations_title": "Standorte"
   },
   "privacy": {
     "back_to_top": "Zurück nach oben",
@@ -995,7 +998,8 @@
     "meta_description": "Detaillierte Informationen zu Notdienststationen und Fahrzeugen. Rufnummer, Kennzeichen, Art und Standort von Polizei, Feuerwehr, Krankenwagen und anderen hulpdienstvoertuigen im Benelux.",
     "no_photo_yet": "Noch kein Foto verfügbar. Hast du dieses Fahrzeug oder diesen Post fotografiert?",
     "submit_photo": "Foto einreichen",
-    "no_photo_vws": "Für VWS-Bereitstellungsplätze nehmen wir keine Fotos an."
+    "no_photo_vws": "Für VWS-Bereitstellungsplätze nehmen wir keine Fotos an.",
+    "no_photo_kustwacht": "Von Küstenwache-Standorten nehmen wir keine Gebäudefotos an, nur Fotos der Fahrzeuge."
   },
   "fotografen": {
     "empty": "Fotografen noch nicht gefunden.",
