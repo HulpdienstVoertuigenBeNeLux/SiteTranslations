@@ -613,6 +613,7 @@
     "no_photo_yet": "No photo available yet. Did you photograph this vehicle or building?",
     "submit_photo": "Submit photo",
     "no_photo_vws": "We do not accept photos of VWS standby locations.",
+    "no_photo_rijksrederij": "For this Rijksrederij group we only accept photos of the boats.",
     "no_photo_kustwacht": "We don't accept photos of coastguard buildings, only of their vehicles."
   },
   "error404": {

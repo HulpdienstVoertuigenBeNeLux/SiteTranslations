@@ -1001,6 +1001,7 @@
     "no_photo_yet": "Pas encore de photo disponible. Avez-vous photographié ce véhicule ou ce post ?",
     "submit_photo": "Soumettre la photo",
     "no_photo_vws": "Nous n'acceptons pas de photos des emplacements de stationnement VWS.",
+    "no_photo_rijksrederij": "Pour ce groupe de la Rijksrederij, nous n'acceptons que des photos des bateaux.",
     "no_photo_kustwacht": "Nous n'acceptons pas de photos des bâtiments de la garde côtière, uniquement de leurs véhicules."
   },
   "fotografen": {

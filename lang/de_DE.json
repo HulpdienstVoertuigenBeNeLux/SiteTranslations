@@ -1001,6 +1001,7 @@
     "no_photo_yet": "Noch kein Foto verfügbar. Hast du dieses Fahrzeug oder diesen Post fotografiert?",
     "submit_photo": "Foto einreichen",
     "no_photo_vws": "Für VWS-Bereitstellungsplätze nehmen wir keine Fotos an.",
+    "no_photo_rijksrederij": "Von dieser Rijksrederij-Gruppe nehmen wir nur Fotos der Boote an.",
     "no_photo_kustwacht": "Von Küstenwache-Standorten nehmen wir keine Gebäudefotos an, nur Fotos der Fahrzeuge."
   },
   "fotografen": {

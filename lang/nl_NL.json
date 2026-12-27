@@ -613,6 +613,7 @@
     "no_photo_yet": "Nog geen foto beschikbaar. Heb jij dit voertuig of deze post gefotografeerd?",
     "submit_photo": "Foto inzenden",
     "no_photo_vws": "Voor VWS-standplaatsen nemen we geen foto's aan.",
+    "no_photo_rijksrederij": "Van deze Rijksrederij-groep nemen we alleen foto's van de boten aan.",
     "no_photo_kustwacht": "Van kustwachtlocaties nemen we geen foto's van het gebouw aan, alleen van de voertuigen."
   },
   "error404": {
