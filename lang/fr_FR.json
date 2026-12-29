@@ -1017,10 +1017,13 @@
     "photo_one": "photo",
     "community_title": "Communauté",
     "community_subtitle": "Photos de photographes sans compte sur ce site.",
-    "community_more": "Charger plus de photos"
+    "community_more": "Charger plus de photos",
+    "community_subtitle2": "Photos qui ne sont pas (ou plus) liées à un compte.",
+    "community_all": "Voir dans Toutes les photos"
   },
   "fotos": {
     "all_photographers": "Tous les photographes",
+    "community": "Non lié à un compte",
     "all_services": "Tous les services d'urgence",
     "empty": "Aucune photo trouvée.",
     "error": "Les photos ne pouvaient pas être chargées.",

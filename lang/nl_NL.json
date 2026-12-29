@@ -1014,7 +1014,9 @@
     "photo_one": "foto",
     "community_title": "Community",
     "community_subtitle": "Foto's van fotografen zonder account op deze website.",
-    "community_more": "Meer foto's laden"
+    "community_more": "Meer foto's laden",
+    "community_subtitle2": "Foto's die niet (meer) aan een account gekoppeld zijn.",
+    "community_all": "Bekijk in Alle foto's"
   },
   "fotos": {
     "page_title": "Alle foto's - HulpdienstvoertuigenBenelux",
@@ -1028,6 +1030,7 @@
     "of": "van",
     "all_services": "Alle hulpdiensten",
     "all_photographers": "Alle fotografen",
+    "community": "Niet aan account gekoppeld",
     "reset": "Wis filters",
     "sort_newest": "Nieuwste eerst",
     "sort_oldest": "Oudste eerst",

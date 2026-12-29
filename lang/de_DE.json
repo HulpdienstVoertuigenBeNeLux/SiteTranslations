@@ -1017,10 +1017,13 @@
     "photo_one": "foto",
     "community_title": "Community",
     "community_subtitle": "Fotos von Fotografen ohne Konto auf dieser Website.",
-    "community_more": "Weitere Fotos laden"
+    "community_more": "Weitere Fotos laden",
+    "community_subtitle2": "Fotos, die nicht (mehr) mit einem Konto verknüpft sind.",
+    "community_all": "In Alle Fotos ansehen"
   },
   "fotos": {
     "all_photographers": "Alle Fotografen",
+    "community": "Nicht mit einem Konto verknüpft",
     "all_services": "Alle Notdienste",
     "empty": "Noch keine Bilder gefunden.",
     "error": "Fotos konnten nicht geladen werden.",
