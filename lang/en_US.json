@@ -1014,7 +1014,9 @@
     "photo_one": "photo",
     "community_title": "Community",
     "community_subtitle": "Photos by photographers without an account on this website.",
-    "community_more": "Load more photos"
+    "community_more": "Load more photos",
+    "community_subtitle2": "Photos that are not (or no longer) linked to an account.",
+    "community_all": "View in All photos"
   },
   "fotos": {
     "page_title": "All photos - HulpdienstvoertuigenBenelux",
@@ -1028,6 +1030,7 @@
     "of": "of",
     "all_services": "All emergency services",
     "all_photographers": "All photographers",
+    "community": "Not linked to an account",
     "reset": "Clear filters",
     "sort_newest": "Newest first",
     "sort_oldest": "Oldest first",
